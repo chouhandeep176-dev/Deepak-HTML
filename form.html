@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>forms</title>
+  </head>
+  <body>
+    <!-- basic form one -->
+    <form>
+        <label for="name">User Name :</label>
+        <input id="name" type="text" placeholder="enter name">
+        <br> <br>
+
+        <label for="pass"> Password :</label>
+        <input id="pass" type="text" placeholder="enter password">
+        <br><br>
+
+        <input id="gen1" type="radio">
+        <label for="gen1">male</label>
+
+        <input id="gen2" type="radio">
+        <label for="gen2">female</label>
+
+        <input id="gen3" type="radio">
+        <label for="gen3">other</label>
+        <br><br>
+
+        <label for="d">D.O.B :</label>
+        <input type="date" id="d">
+        <br><br>
+
+        <button>submit</button>
+        
+    </form>
+
+        <br><br> <br>
+
+
+    <!-- basic form 2 -->
+    <form>
+
+        <fieldset style="display: inline;">
+            <legend> FORM </legend>
+
+        <fieldset style="display: inline;">
+            <legend>personal info</legend> <br>
+
+            <label for="fname">First-Name</label>
+            <input type="text" id="fname" placeholder="enter name..."> <br><br>
+
+            <label for="lname">Last-Name</label>
+            <input type="text" id="lname" placeholder="enter name...">
+
+        </fieldset>
+
+        <br>
+
+        <fieldset style="display: inline;">
+            <legend>Gender</legend> <br>
+
+            <label for="g1">male</label>
+            <input name="same" id="g1" type="radio">  <br><br>
+
+            <label for="g2">female</label>
+            <input name="same" id="g2" type="radio"> <br><br>
+
+            <label for="g3">other</label>
+            <input name="same" id="g3" type="radio"> <br><br>
+
+
+        </fieldset>
+
+        <br>
+
+        <fieldset style="display: inline;">
+            <legend>select language</legend> <br>
+
+            <label for="cb1">hindi</label>
+            <input id="cb1" type="checkbox">  <br><br>
+
+            <label for="cb2">english</label>
+            <input id="cb2" type="checkbox"> <br><br>
+
+            <label for="cb3">marathi</label>
+            <input id="c3" type="checkbox"> <br><br>
+
+
+        </fieldset>
+        
+        <br> 
+
+        <fieldset style="display: inline;">
+            <label for="selector">select server :</label>
+
+            <select id="selector">
+                <option value="srver1">srver1</option>
+                <option value="srver2">srver2</option>
+                <option value="srver3">srver3</option>
+                <option value="srver4">srver4</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="display: inline;">
+            <legend>edit</legend> <br>
+
+            <label for="bio">enter bio :</label>
+            <textarea name="bio" id="bio" cols="30" rows="10" placeholder="enter the bio..."></textarea>
+        </fieldset>
+
+    </fieldset>
+
+    <fieldset style="display: inline;">
+        <legend>Submission</legend>
+        <input type="submit" value="Submit">
+    </fieldset>
+
+    </form>
+
+    <br><br> <br>
+
+    <!-- form two -->
+
+    <form style="display: inline">
+      <fieldset style="display: inline">
+        <legend style="display: inline">form</legend>
+
+        <label for="countries"> select your country :</label> <br />F
+        <select style="display: inline" name="coutrySelector" id="countries">
+          <option value="choose" selected>choose</option>
+          <option value="India">India</option>
+          <option value="USA">USA</option>
+          <option value="Japan">Japan</option>
+          <option value="China">China</option>
+        </select>
+        <br />
+
+        <button style="display: inline">Submit</button>
+      </fieldset>
+    </form>
+
+    <br><br> <br>
+
+
+    <!-- form three -->
+    <from>
+      <fieldset style="display: inline">
+        Input formats
+        <label for="name">Name :</label>
+        <input type="text" id="name" maxlength="3" required/>
+        <br /><br />
+
+        <label for="rate">set volume(0-100) : </label>
+        <input id="rate" type="range" min="0" step="25" max="100" value="100">
+        <br><br>
+
+        <label for="search">search : </label>
+        <input id="search" name="search" type="search">
+        <br><br>
+
+        <label for="wk"> week and year : </label>
+        <input type="week" id="wk" name="wk" >
+        <br><br>
+
+        <label for="n"> User Name :</label>
+        <input type="text" id="n"disabled value="disabled"/>
+        <br /><br />
+
+        <label for="pass"> Password :</label>
+        <input type="password" id="pass" pattern="[a-z A-Z 0-5]" title=" only alphanumeric value"/>
+        <br /><br />
+
+        <label for="not"> you can not change me </label>
+        <input type="text" id="not"  readonly/>
+        <br /><br />
+
+        <label for="g1">Male :</label>
+        <input name="same" type="radio" id="g1" checked/>
+        <label for="g2">Female :</label>
+        <input name="same" type="radio" id="g2" />
+        <label for="g3">Other :</label> 
+        <input name="same" type="radio" id="g3" />
+        <br /><br />
+
+        <label for="box"> English :</label>
+        <input name="boxes" type="checkbox" id="box" />
+        <label for="box"> Hindi :</label>
+        <input name="boxes" type="checkbox" id="box" checked/>
+        <br /><br />
+
+        <label for="date"> D.O.B(min year 1980) :</label>
+        <input type="date" id="date" name="date" max="1989-3-21" />
+        <br /><br />
+
+        <label for="dt"> Enter date and time  :</label>
+        <input type="datetime-local" id="dt" name="dt"/>
+        <br /><br />
+
+        <label for="w"> Enter  weight :</label>
+        <input type="number" id="w" name="dt" min="0" max="40" step="13"/>
+        <br /><br />
+
+        <label for="email"> Enter email id :</label>
+        <input type="email" id="email" name="email"/>
+        <br /><br />
+
+        <label for="fl"> Select file :</label>
+        <input type="file" id="fl" />
+        <br /><br />
+
+        <label for="mth"> Eter a number :</label>
+        <input type="number" id="mth" max="5" min="-2"/>
+        <br /><br />
+
+        <label for="img"> image </label>
+        <input type="image" id="img" src="Republic.png" />
+        <br /><br />
+
+        <label for="clr"></label> Select color :<input id="clr" type="color">
+        <br><br>
+
+        <input type="button" onclick="alert('why you clicked me')" value="don't ckick">
+        <br /><br />
+
+        <input type="submit" value="Submit" />
+      </fieldset>
+    </from>
+
+        <br><br> <br>
+
+
+    <!-- form four -->
+    <form >
+      <fieldset style="display: inline">
+        <legend> user info </legend> <br>
+      <label for="name"> User name :</label><input name="name" id="name" type="text" /> <br> <br>
+
+      <label for="pass">Password :</label><input name="password" id="pass" type="password" /> <br> <br>
+      
+      <input name="Reset" type="reset" value="refill"/>
+      <input name="Submission" type="submit" value="done"/>
+    </fieldset>
+    </form>
+  </body>
+</html>

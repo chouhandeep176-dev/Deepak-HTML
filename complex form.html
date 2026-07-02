@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration form</title>
+  </head>
+  <body>
+    <!-- form one -->
+    <!-- <form>
+      <fieldset style="display: inline">
+        <legend><strong>Event Registration</strong></legend>
+
+        <label for="name">Name : </label>
+        <input name="name" id="name" type="text" maxlength="20" />
+        <br />
+        <br />
+
+        <label for="mail">Email : </label>
+        <input name="mail" id="mail" type="email" />
+        <br />
+        <br />
+        <label for="telno.">Phone : </label>
+        <input name="telno." id="telno." type="tel" maxlength="10" />
+        <br />
+        <br />
+
+        <label for="profession"> Occupation : </label>
+        <select name="profession" id="profession">
+          <option value="engineer">engineer</option>
+          <option value="doctor">doctor</option>
+          <option value="teacher">teacher</option>
+          <br />
+          <br />
+        </select>
+        <br />
+        <br />
+
+        <strong>types of interset</strong> <br />
+        <br />
+
+        <label for="box1">HTML </label>
+        <input name="box1" id="box1" type="checkbox" />
+
+        <label for="box2">cpp </label>
+        <input name="box2" id="box2" type="checkbox" />
+
+        <label for="box3">java </label>
+        <input name="box2" id="box3" type="checkbox" />
+        <br />
+        <br />
+
+        <label for="cmt"> Enter comment : </label> <br />
+        <textarea name="cmt" id="cmt" cols="30" rows="10"></textarea> <br />
+
+        <input type="submit" value="Register" />
+      </fieldset>
+    </form> -->
+
+    <!-- form two-->
+    <h2>Fill the application form below : </h2>
+    <br />
+    <form>
+      <fieldset style="display: inline">
+        <legend><strong>Application form</strong></legend>
+        <br />
+
+        <label for="name">Name : </label>
+        <input name="username" id="name" type="text" max="20" /><br /><br />
+
+        <label for="email">Email ID : </label>
+        <input name="email" id="email" type="email" /><br /><br />
+
+        <label for="phone">phone no. : </label>
+        <input name="phone" id="phone" type="tel" maxlength="10" /><br /><br />
+
+        <label for="resume">Resume : </label>
+        <input name="resume" id="resume" type="file" /><br /><br />
+
+        <label for="exp">Experience(in years) : </label>
+        <input name="exp" id="exp" type="number" min="0" max="25" />
+        <br /><br />
+
+        <fieldset style="display: inline">
+          <legend><strong>Skills</strong></legend>
+
+          <label for="skill1">HTML : </label>
+          <input name="skill1" id="skill1" type="checkbox" /> <br />
+          <br />
+
+          <label for="skill2">JavaScript : </label>
+          <input name="skill2" id="skill2" type="checkbox" /> <br />
+          <br />
+
+          <label for="skill3">CSS : </label>
+          <input name="skill3" id="skill3" type="checkbox" /> <br />
+          <br />
+        </fieldset>
+        <br /><br />
+
+        <fieldset style="display: inline">
+          <legend><strong>Education</strong></legend>
+
+          <label for="edulvl"> Profession : </label>
+          <select name="edulvl" id="edulvl">
+            <option value=" high school">high school</option>
+            <option value=" primary school">primary school</option>
+            <option value=" senior school">senior school</option>
+            <option value=" graduate">graduate</option>
+            <option value=" prefer not say">prefer not say</option>
+          </select>
+          <br />
+
+          <p>Availability</p>
+
+          <label for="fulltime">Full-time </label>
+          <input id="fulltime" name="userAvailability" type="radio" />
+          <br /><br />
+
+          <label for="parttime">part-time </label>
+          <input id="parttime" name="userAvailability" type="radio" />
+        </fieldset>
+        <br /><br />
+
+        <label for="cmt"> Addition comment </label> <br />
+        <textarea
+          name="comment"
+          id="cmt"
+          cols="30"
+          rows="10"
+          placeholder="comment here..."
+        ></textarea>
+        <br /><br />
+
+        <input type="submit" value="Submit appliation" />
+      </fieldset>
+    </form>
+
+    <!-- form three -->
+    <!-- <h2>Complex form</h2>
+    <form>
+      <fieldset style="display: inline">
+        <legend><strong>Form</strong></legend>
+
+        <fieldset style="display: inline">
+          <legend><strong>Personal infromation</strong></legend>
+          <br />
+
+          <label for="name">Name : </label>
+          <input id="name" name="name" type="text" />
+          <br /><br />
+
+          <label for="email">Email : </label>
+          <input id="email" name="email" type="email" />
+          <br /><br />
+
+          <label for="phno">Phone : </label>
+          <input id="phno" name="phno" type="tel" maxlength="12" />
+          <br /><br />
+
+          <label for="DOB">Date of Birth : </label>
+          <input id="DOB" name="DOB" type="date" />
+          <br /><br />
+
+          <p style="display: inline">Gender :</p>
+
+          <label for="g1">Male </label>
+          <input checked id="g1" name="gen" type="radio" />
+
+          <label for="g2">Female </label>
+          <input id="g2" name="gen" type="radio" />
+          <br />
+          <br />
+
+          <label for="country">Country : </label>
+          <select name="country" id="country">
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="China">China</option>
+            <option value="Japan">Japan</option>
+            <option value="UAE">UAE</option>
+            <option selected hidden value="choose-country">choose-country</option>
+
+            <option selected value="other">other</option>
+          </select>
+          <br /><br />
+        </fieldset>
+        <br />
+        <br />
+
+        <fieldset style="display: inline">
+          <legend><strong>Address Information</strong></legend>
+          <br />
+
+          <label for="street">Street : </label>
+          <input name="street" id="street" type="text" />
+          <br /><br />
+
+          <label for="city">City : </label>
+          <input name="city" id="city" type="text" />
+          <br /><br />
+
+          <label for="state">State : </label>
+          <input name="state" id="state" type="text" />
+          <br /><br />
+
+          <label for="zip"> Zip code : </label>
+          <input name="zip" id="zip" type="text" pattern="[0-9a-zA-Z/:]*" />
+          <br /><br />
+        </fieldset>
+        <br />
+        <br />
+
+        <fieldset style="display: inline">
+          <legend style="display: inline">
+            <strong>Other Information</strong>
+          </legend>
+
+          <label for="cmmt"> Enter Comments : </label> <br />
+          <textarea name="cmmt" id="cmmt" cols="30" rows="10"></textarea>
+          <br /><br />
+        </fieldset>
+        <br />
+        <br />
+
+        <label for="terms">Terms and services </label>
+        <input name="terms" id="terms" type="checkbox" />
+        <br />
+        <br />
+
+        <input type="submit" value="Submit" />
+      </fieldset>
+    </form> -->
+  </body>
+</html>
